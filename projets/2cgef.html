@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2CGEF, une application web de gestion pour les cabinets comptables. Un projet présenté par GODAPE.">
+  <title>2CGEF — Portfolio GODAPE</title>
+  <link rel="icon" type="image/png" href="../apeatro-kokouvi.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="container" aria-label="Navigation principale">
+    <a class="brand" href="../index.html"><img src="../apeatro-kokouvi.png" alt="" width="38" height="38"><span>GODAPE<span class="brand-dot" aria-hidden="true">.</span></span></a>
+    <a class="back-link" href="../index.html#projets"><span aria-hidden="true">←</span> Tous les projets</a>
+  </nav>
+</header>
+<main>
+  <section class="project-hero" aria-labelledby="project-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">Projet web</span>
+        <h1 class="project-title-with-logo" id="project-title">
+          <img class="project-logo" src="./logo-2cgef.jpg" alt="" width="992" height="1086">
+          <span>2CGEF</span>
+        </h1>
+        <p class="lead">Une application web de gestion destinée aux cabinets comptables.</p>
+      </div>
+      <dl class="project-facts">
+        <dt>Public</dt><dd>Cabinets comptables</dd>
+        <dt>Domaine</dt><dd>Gestion</dd>
+      </dl>
+    </div>
+  </section>
+  <section class="container project-details" aria-labelledby="detail-title">
+    <h2 id="detail-title">Présentation du projet</h2>
+    <p>2CGEF réunit la gestion des clients, le suivi des échéances fiscales et le classement des documents dans un espace de travail accessible depuis un navigateur.</p>
+  </section>
+  <div class="container project-overview">
+    <section class="overview-card" aria-labelledby="contribution-title">
+      <h2 id="contribution-title">Ma contribution</h2>
+      <p>J’ai contribué au développement full stack de 2CGEF, de l’interface utilisée par le cabinet à l’API qui l’alimente.</p>
+      <ul class="contribution-list">
+        <li><strong>Interface web :</strong> travail sur le tableau de bord et les écrans de gestion des clients, de suivi fiscal et de consultation des documents.</li>
+        <li><strong>API métier :</strong> travail sur les routes de gestion des clients et la logique de suivi des obligations fiscales.</li>
+      </ul>
+    </section>
+    <section class="overview-card" aria-labelledby="technologies-title">
+      <h2 id="technologies-title">Technologies utilisées</h2>
+      <dl class="tech-stack">
+        <div><dt>Interface</dt><dd><span>React</span><span>TypeScript</span><span>Vite</span><span>Tailwind CSS</span></dd></div>
+        <div><dt>Serveur</dt><dd><span>Node.js</span><span>Express</span><span>TypeScript</span></dd></div>
+        <div><dt>Données</dt><dd><span>PostgreSQL</span><span>Sequelize</span></dd></div>
+      </dl>
+    </section>
+  </div>
+  <section class="container screenshots" aria-labelledby="screenshots-title">
+    <h2 id="screenshots-title">Captures d’écran</h2>
+    <p>Ces captures montrent l’interface 2CGEF en démonstration avec des données fictives. Cliquez sur une image pour l’ouvrir en grand.</p>
+    <div class="gallery" id="project-gallery">
+      <figure>
+        <a href="./captures/2cgef/tableau-de-bord.webp" aria-label="Agrandir la capture du tableau de bord">
+          <img src="./captures/2cgef/tableau-de-bord.webp" alt="Tableau de bord avec les indicateurs du cabinet, l’activité récente et le calendrier fiscal" width="1440" height="900" loading="lazy">
+        </a>
+        <figcaption>Tableau de bord</figcaption>
+      </figure>
+      <figure>
+        <a href="./captures/2cgef/gestion-clients.webp" aria-label="Agrandir la capture de la gestion des clients">
+          <img src="./captures/2cgef/gestion-clients.webp" alt="Liste de clients fictifs avec leur régime fiscal et les actions disponibles" width="1440" height="900" loading="lazy">
+        </a>
+        <figcaption>Gestion des clients</figcaption>
+      </figure>
+      <figure>
+        <a href="./captures/2cgef/suivi-fiscal.webp" aria-label="Agrandir la capture du suivi fiscal">
+          <img src="./captures/2cgef/suivi-fiscal.webp" alt="Suivi fiscal avec des filtres par période, type, statut et client" width="1440" height="900" loading="lazy">
+        </a>
+        <figcaption>Suivi fiscal</figcaption>
+      </figure>
+      <figure>
+        <a href="./captures/2cgef/documents.webp" aria-label="Agrandir la capture de la gestion des documents">
+          <img src="./captures/2cgef/documents.webp" alt="Liste de documents fictifs classés par espace et par client" width="1440" height="900" loading="lazy">
+        </a>
+        <figcaption>Gestion des documents</figcaption>
+      </figure>
+      <figure>
+        <a href="./captures/2cgef/connexion.webp" aria-label="Agrandir la capture de l’écran de connexion">
+          <img src="./captures/2cgef/connexion.webp" alt="Écran de connexion à 2CGEF avec les champs d’identification vides" width="1440" height="900" loading="lazy">
+        </a>
+        <figcaption>Écran de connexion</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="container"><span>Portfolio GODAPE</span><a href="../index.html#contact">Me contacter</a></div></footer>
+<dialog class="capture-viewer" id="capture-viewer" aria-labelledby="capture-title">
+  <header class="capture-viewer-header">
+    <h2 id="capture-title">Capture d’écran</h2>
+    <form method="dialog">
+      <button class="capture-close" type="submit" autofocus><span aria-hidden="true">×</span> Fermer</button>
+    </form>
+  </header>
+  <div class="capture-viewer-media"></div>
+</dialog>
+<script>
+  const gallery = document.getElementById('project-gallery');
+  const viewer = document.getElementById('capture-viewer');
+  const caption = document.getElementById('capture-title');
+  const media = viewer.querySelector('.capture-viewer-media');
+  let activeLink;
+
+  if (typeof viewer.showModal === 'function') {
+    gallery.querySelectorAll('figure > a').forEach(link => link.setAttribute('aria-haspopup', 'dialog'));
+
+    gallery.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const link = event.target.closest('figure > a');
+      const thumbnail = link?.querySelector('img');
+      if (!thumbnail || viewer.open) return;
+
+      event.preventDefault();
+      activeLink = link;
+      caption.textContent = link.closest('figure').querySelector('figcaption').textContent;
+      const image = document.createElement('img');
+      image.alt = thumbnail.alt;
+      image.src = link.href;
+      media.replaceChildren(image);
+      viewer.showModal();
+    });
+
+    viewer.addEventListener('close', () => {
+      media.replaceChildren();
+      activeLink?.focus({preventScroll: true});
+      activeLink = null;
+    });
+  }
+</script>
+</body>
+</html>
